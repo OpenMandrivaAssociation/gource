@@ -1,7 +1,7 @@
 Summary:        Software version control visualization tool
 Name:           gource
 Version:        0.56
-Release:        2
+Release:        3
 License:        GPLv3
 Group:          Monitoring
 URL:            https://gource.io
